@@ -1,0 +1,9 @@
+# Sign Language Recognition — Requirements
+# Use opencv-python (NOT opencv-python-headless) for webcam support
+
+opencv-python>=4.5.0
+scikit-learn>=1.0.0
+numpy>=1.21.0
+pandas>=1.3.0
+matplotlib>=3.4.0
+kaggle>=1.5.0
